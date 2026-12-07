@@ -1,30 +1,34 @@
 import type { Metadata, Site, Socials } from "@types";
 
 export const SITE: Site = {
-  TITLE: "Henrique GC",
-  DESCRIPTION:
-    "Henrique GC. I build backends and lead the teams behind them.",
+  TITLE: "Henrique Gabini",
+  DESCRIPTION: "Henrique Gabini. Engineer. Team lead. Problem solver.",
   EMAIL: "henriq4net@gmail.com",
 };
 
 export const HOME: Metadata = {
-  TITLE: "Henrique GC",
+  TITLE: "Henrique Gabini",
   DESCRIPTION: SITE.DESCRIPTION,
 };
 
 export const ABOUT: Metadata = {
   TITLE: "About",
-  DESCRIPTION: "About Henrique GC, backend software engineer in Brazil.",
+  DESCRIPTION: "About Henrique Gabini, backend software engineer in Brazil.",
 };
 
 export const BLOG: Metadata = {
   TITLE: "Writing",
-  DESCRIPTION: "Writing by Henrique GC.",
+  DESCRIPTION: "Writing by Henrique Gabini.",
 };
 
 export const PROJECTS: Metadata = {
   TITLE: "Work",
-  DESCRIPTION: "Work by Henrique GC.",
+  DESCRIPTION: "Work by Henrique Gabini."
+};
+
+export const SERVICES: Metadata = {
+  TITLE: "Services",
+  DESCRIPTION: "Backend builds, technical rescues and tech leadership by Henrique Gabini.",
 };
 
 export const SOCIALS: Socials = [
