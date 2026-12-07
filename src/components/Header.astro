@@ -1,6 +1,7 @@
 ---
 const path = Astro.url.pathname;
 const nav = [
+  { href: "/services", label: "services" },
   { href: "/projects", label: "work" },
   { href: "/blog", label: "writing" },
   { href: "/about", label: "about" },
@@ -8,7 +9,7 @@ const nav = [
 ---
 
 <header>
-  <a href="/" class="brand"><span class="logo">h</span>henrique gc</a>
+  <a href="/" class="brand"><span class="logo">h</span>henrique gabini</a>
   <nav>
     {
       nav.map((n) => (

@@ -1,0 +1,39 @@
+---
+import Layout from "@layouts/Layout.astro";
+import { SERVICES, SITE } from "@consts";
+
+const offers = [
+  {
+    title: "Backend build",
+    text: "An API, database and deployment for your product, with a fixed scope and price agreed up front.",
+  },
+  {
+    title: "Technical rescue",
+    text: "Your system is slow, fragile or hard to change. I audit it, fix the worst problems and hand over a clear plan.",
+  },
+  {
+    title: "Tech lead on retainer",
+    text: "Monthly help with architecture decisions, code review and keeping your team moving.",
+  },
+];
+---
+
+<Layout title={SERVICES.TITLE} description={SERVICES.DESCRIPTION}>
+  <h1>How I can <span class="marker">help</span>.</h1>
+  <p>Java/Spring and Node.js backends, AWS, and the people side of shipping them.</p>
+
+  <ul class="offers">
+    {
+      offers.map((o) => (
+        <li>
+          <h3>{o.title}</h3>
+          <p>{o.text}</p>
+        </li>
+      ))
+    }
+  </ul>
+
+  <p class="cta">
+    <a href={`mailto:${SITE.EMAIL}?subject=Project`}>Tell me about your project →</a>
+  </p>
+</Layout>

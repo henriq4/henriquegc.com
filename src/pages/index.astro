@@ -11,10 +11,13 @@ const posts = (await getCollection("blog", (e) => !e.data.draft)).sort(byDate);
 ---
 
 <Layout title={HOME.TITLE} description={HOME.DESCRIPTION}>
-  <h1>
-    I build backends and <span class="marker">lead the teams</span> behind them.
-  </h1>
-  <p>Java and Spring, mostly. Engineer, project lead and CTO so far. Based in Brazil, open to remote roles.</p>
+  <h1>Hi, I'm <span class="marker">Henrique</span>.</h1>
+  <p class="tagline">Engineer. Team lead. Problem solver.</p>
+  <p>
+    I build backends, mostly in Java and Spring, and lead the teams behind them. Based in Brazil, working in
+    English and Portuguese.
+  </p>
+  <p class="cta"><a href="/services">Available for projects. See how I can help →</a></p>
   <Socials />
 
   <section>
